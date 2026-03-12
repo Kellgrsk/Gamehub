@@ -1,0 +1,64 @@
+.vivix {
+
+           background: #012b19;
+           background: linear-gradient(90deg, rgba(1, 20, 12, 1) 0%, rgba(9, 121, 117, 1) 30%, rgba(41, 166, 137, 1) 38%, rgba(49, 181, 75, 1) 57%, rgba(20, 110, 26, 1) 77%);
+           display: flex;
+       justify-content: space-between;
+       height: 80px;
+       align-items: center;
+       color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+h3 {font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 100px;
+    color: rgb(255, 255, 255);
+}
+
+body{
+background-color: #01140c;
+
+
+}
+
+h2{font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+.divPai {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 200px;
+   padding-left: 50px;
+   padding-right: 50px;
+    margin-bottom: 200px;
+}
+
+.imagem{
+    height: 400px;
+    width: 500px ;
+    border-radius: 30px;
+}
+
+.vivix a{
+color: rgb(245, 180, 49);
+    text-decoration: none;
+
+}
+
+button{
+background-color: green;
+display: inline block;
+   color: white;
+    height: 50px;
+    width: 200px;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    text-decoration: none;
+
+}
